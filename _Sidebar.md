@@ -3,6 +3,10 @@
 - [Parts list](https://github.com/dhrobinson/NUS-005BT/wiki/Parts-list)
 
 ## Build
-- [Assembly](https://github.com/dhrobinson/NUS-005BT/wiki/Assembly)
+- Breadboard assembly
+- Arduino software
+- RN42 configuration
+- [Final Assembly](https://github.com/dhrobinson/NUS-005BT/wiki/Assembly)
 
 ## Retropie
+- Configuration

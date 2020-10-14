@@ -1,5 +1,3 @@
-# Parts list
-
 **1. N64 controller** (Part NUS-005)  
 You can pick these up on ebay pretty cheaply, and repair a loose joystick very easily. There are various methods but I cut a sliver from a wall plug and use that to lift the joystick to its original position.
 
